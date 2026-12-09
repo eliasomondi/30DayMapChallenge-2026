@@ -2,7 +2,7 @@
 
 Thirty maps for the [#30DayMapChallenge](https://30daymapchallenge.com), one for each day of November 2026, by Elias Omondi. I'm a geospatial scientist in Nairobi working on restoration monitoring at World Resources Institute, and I used this month as an open showcase of agentic mapping, with most of the maps built with Claude doing the data work and the code while I steered. The last one I drew by hand.
 
-[![Deep forest, Day 10](day10-deep-forest/deep_forest.png)](day10-deep-forest/)
+![All thirty maps](recap/30daymapchallenge-2026-all-maps.jpg)
 
 Each day has its own folder with the map or video exactly as posted on LinkedIn, a write-up of how it was made, links to the data, and the scripts. Everything here is free to download and share with credit.
 
@@ -38,8 +38,6 @@ Each day has its own folder with the map or video exactly as posted on LinkedIn,
 | 28 | Feeling | [The hottest it felt in 2024](day28-the-hottest-it-felt/) | map | [post](https://www.linkedin.com/feed/update/urn:li:activity:7532373660972609536/) |
 | 29 | Raster | [The braided rivers of Skeiðarársandur, Iceland](day29-braided-rivers/) | map | [post](https://www.linkedin.com/feed/update/urn:li:activity:7533094600446676992/) |
 | 30 | Pen and paper | [Around the world in 30 maps](day30-pen-and-paper/) | hand-drawn, time-lapse | [post](https://www.linkedin.com/feed/update/urn:li:activity:7533261571787997184/) |
-
-All thirty maps on one page: [recap/30daymapchallenge-2026-all-maps.jpg](recap/30daymapchallenge-2026-all-maps.jpg)
 
 ## About the scripts
 
