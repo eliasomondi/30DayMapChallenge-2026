@@ -34,8 +34,6 @@ In the animation every first rain flares rust and fades over about two weeks. Th
 - `first_rain_prep.py` finds the first rains after 30 dry days
 - `anim.py` draws the frames and writes the video
 
-The data steps were rebuilt after the original working files were lost. I checked the rebuilt first-rain rule in Earth Engine against the posted frames for 16 October and 7 June, and the rust patches fall in the same places.
-
 Original post on LinkedIn: [Day 19, Smell](https://www.linkedin.com/feed/update/urn:li:activity:7529192714979119104/)
 
 © Elias Omondi, 2026

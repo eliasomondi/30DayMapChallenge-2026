@@ -28,8 +28,6 @@ For each of the 366 days of 2024 I took the day's highest 2 m air temperature an
 - `heat_index_era5land.js` computes the year's highest heat index in Earth Engine and exports it
 - `heat.py` draws the map
 
-The Earth Engine step was rebuilt after the original working files were lost. Run on the same data it gives the posted values: 61 °C on the UAE Gulf coast, 53 in Jacobabad, 51 in Kolkata, 41 in Lagos and 30 in Nairobi.
-
 Original post on LinkedIn: [Day 28, Feeling](https://www.linkedin.com/feed/update/urn:li:activity:7532373660972609536/)
 
 © Elias Omondi, 2026

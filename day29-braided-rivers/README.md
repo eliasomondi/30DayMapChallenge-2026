@@ -10,7 +10,7 @@ Geologists call a plain like this a sandur, an Icelandic word now used the world
 
 ## How I made it
 
-The colour is a median of 25 cloud-masked Sentinel-2 images from July to September 2025, which clears away most of the cloud and leaves the summer surface. The relief is ÍslandsDEM, Iceland's national 10 m elevation model, turned into a hillshade and multiplied gently into the colour, so the moraines and the glacier tongue stand up out of the flat sandur. A touch of local contrast (CLAHE on the lightness channel only) then brings out the thinnest braids without changing the colours. The map keeps only what it needs: the title, a small north arrow and a scale bar.
+The colour is a median of 25 Sentinel-2 images from July to September 2025, every scene over the sandur with less than 44% cloud, with the remaining cloud and shadow masked out pixel by pixel. The median clears away most of the cloud and leaves the summer surface. The relief is ÍslandsDEM, Iceland's national 10 m elevation model, turned into a hillshade and multiplied gently into the colour, so the moraines and the glacier tongue stand up out of the flat sandur. A touch of local contrast (CLAHE on the lightness channel only) then brings out the thinnest braids without changing the colours. The map keeps only what it needs: the title, a small north arrow and a scale bar.
 
 ## Data
 
@@ -23,10 +23,9 @@ The colour is a median of 25 cloud-masked Sentinel-2 images from July to Septemb
 
 ## Scripts
 
+- `day29_sentinel2_composite.js` makes the summer median and the ÍslandsDEM hillshade in Earth Engine
 - `day29_enhance_iceland.py` blends the ÍslandsDEM hillshade into the colour and adds local contrast
 - `day29_compose_closeups.py` lays out the map with the title, north arrow and scale bar
-
-The Earth Engine step that made the composite was not saved with these scripts.
 
 Original post on LinkedIn: [Day 29, Raster](https://www.linkedin.com/feed/update/urn:li:activity:7533094600446676992/)
 

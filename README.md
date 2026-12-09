@@ -2,7 +2,7 @@
 
 Thirty maps for the [#30DayMapChallenge](https://30daymapchallenge.com), one for each day of November 2026, by Elias Omondi. I'm a geospatial scientist in Nairobi working on restoration monitoring at World Resources Institute, and I used this month as an open showcase of agentic mapping, with most of the maps built with Claude doing the data work and the code while I steered. The last one I drew by hand.
 
-![All thirty maps](recap/30daymapchallenge-2026-all-maps.jpg)
+[![Deep forest, Day 10](day10-deep-forest/deep_forest.png)](day10-deep-forest/)
 
 Each day has its own folder with the map or video exactly as posted on LinkedIn, a write-up of how it was made, links to the data, and the scripts. Everything here is free to download and share with credit.
 
@@ -39,9 +39,11 @@ Each day has its own folder with the map or video exactly as posted on LinkedIn,
 | 29 | Raster | [The braided rivers of Skeiðarársandur, Iceland](day29-braided-rivers/) | map | [post](https://www.linkedin.com/feed/update/urn:li:activity:7533094600446676992/) |
 | 30 | Pen and paper | [Around the world in 30 maps](day30-pen-and-paper/) | hand-drawn, time-lapse | [post](https://www.linkedin.com/feed/update/urn:li:activity:7533261571787997184/) |
 
+All thirty maps on one page: [recap/30daymapchallenge-2026-all-maps.jpg](recap/30daymapchallenge-2026-all-maps.jpg)
+
 ## About the scripts
 
-The scripts are the working code from the month, kept close to how they ran, so file paths point at the folders I worked in and need changing before you run them. Most of the maps start from public data pulled through Google Earth Engine, GBIF, OpenStreetMap, NASA and Copernicus, and each folder's write-up names its sources. A few steps were rebuilt after the original working files were lost (the data steps for Days 19 and 28, and the Day 22 animation), and those write-ups say how the rebuild was checked against what was posted.
+The scripts are the working code from the month, kept close to how they ran, so file paths point at the folders I worked in and need changing before you run them. Most of the maps start from public data pulled through Google Earth Engine, GBIF, OpenStreetMap, NASA and Copernicus, and each folder's write-up names its sources.
 
 The month started with a [warning post](https://www.linkedin.com/feed/update/urn:li:activity:7521898134369742848/) on 31 October and ended with the [Day 30 map](https://www.linkedin.com/feed/update/urn:li:activity:7533261571787997184/) drawn with a pencil and a fineliner.
 

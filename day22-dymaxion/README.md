@@ -32,8 +32,6 @@ The film has three moves. The globe turns, with the icosahedron's edges drawn on
 - `nightlights_export.js` exports the night-lights texture from Earth Engine
 - `dymaxion.py` builds the faces, the flattening and the unfolding, and writes the video (`python dymaxion.py still` for the final frame only)
 
-`dymaxion.py` was rebuilt after the original working files were lost. Its final frame lines up triangle for triangle with the posted one, though the globe's opening turn differs a little from the posted film.
-
 Original post on LinkedIn: [Day 22, Projections](https://www.linkedin.com/feed/update/urn:li:activity:7530633849798627328/)
 
 © Elias Omondi, 2026
